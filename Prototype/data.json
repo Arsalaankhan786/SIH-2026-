@@ -1,0 +1,673 @@
+{
+  "case": {
+    "id": "TF-2026-0142",
+    "title": "Operation Shadow Link",
+    "type": "Suspected organised financial network",
+    "status": "Active",
+    "entities": 24,
+    "relationships": 58,
+    "evidence": 47,
+    "patterns": 7
+  },
+  "entities": [
+    {
+      "id": "p1",
+      "type": "PERSON",
+      "name": "Aarav Mehta",
+      "relevance": "High",
+      "reason": "Connects 3 clusters; appears across 3 cases; supported by 6 evidence records.",
+      "cases": 3
+    },
+    {
+      "id": "p2",
+      "type": "PERSON",
+      "name": "Rohan Verma",
+      "relevance": "Moderate",
+      "reason": "High communication activity with multiple entities.",
+      "cases": 2
+    },
+    {
+      "id": "p3",
+      "type": "PERSON",
+      "name": "Kabir Singh",
+      "relevance": "High",
+      "reason": "Bridge between financial and logistics sub-networks.",
+      "cases": 2
+    },
+    {
+      "id": "p4",
+      "type": "PERSON",
+      "name": "Sameer Khan",
+      "relevance": "Moderate",
+      "reason": "Repeated communication and shared location activity.",
+      "cases": 1
+    },
+    {
+      "id": "p5",
+      "type": "PERSON",
+      "name": "Vikram Joshi",
+      "relevance": "Low",
+      "reason": "Mostly local, low-diversity contacts.",
+      "cases": 1
+    },
+    {
+      "id": "p6",
+      "type": "PERSON",
+      "name": "Nitin Rao",
+      "relevance": "High",
+      "reason": "Emerging activity and cross-case recurrence.",
+      "cases": 3
+    },
+    {
+      "id": "ph1",
+      "type": "PHONE",
+      "name": "98765XXXXX",
+      "relevance": "Moderate",
+      "reason": "Linked to 3 people across communication records.",
+      "cases": 3
+    },
+    {
+      "id": "ph2",
+      "type": "PHONE",
+      "name": "98210XXXXX",
+      "relevance": "Low",
+      "reason": "Single-case communication endpoint.",
+      "cases": 1
+    },
+    {
+      "id": "v1",
+      "type": "VEHICLE",
+      "name": "RJ14AB1234",
+      "relevance": "Moderate",
+      "reason": "Appears in surveillance and two case records.",
+      "cases": 2
+    },
+    {
+      "id": "l1",
+      "type": "LOCATION",
+      "name": "Sitapura Warehouse",
+      "relevance": "High",
+      "reason": "Repeated co-location across multiple events.",
+      "cases": 3
+    },
+    {
+      "id": "a1",
+      "type": "ACCOUNT",
+      "name": "ACCT-07\u2022\u2022\u2022\u2022",
+      "relevance": "High",
+      "reason": "Part of rapid transfer chain supported by 4 transaction records.",
+      "cases": 2
+    },
+    {
+      "id": "o1",
+      "type": "ORG",
+      "name": "Northline Traders",
+      "relevance": "Moderate",
+      "reason": "Associated with 4 entities and 2 cases.",
+      "cases": 2
+    },
+    {
+      "id": "P13",
+      "name": "Mihir Bansal",
+      "type": "PERSON",
+      "risk": "Moderate",
+      "cases": [
+        "CASE-091",
+        "CASE-104"
+      ]
+    },
+    {
+      "id": "P14",
+      "name": "Neha Kapoor",
+      "type": "PERSON",
+      "risk": "Low",
+      "cases": [
+        "CASE-104"
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "Arjun Malhotra",
+      "type": "PERSON",
+      "risk": "High",
+      "cases": [
+        "CASE-104",
+        "CASE-117"
+      ]
+    },
+    {
+      "id": "P16",
+      "name": "Sahil Jain",
+      "type": "PERSON",
+      "risk": "Moderate",
+      "cases": [
+        "CASE-117"
+      ]
+    },
+    {
+      "id": "PH03",
+      "name": "99100XXXXX",
+      "type": "PHONE",
+      "risk": "Moderate",
+      "cases": [
+        "CASE-104",
+        "CASE-117"
+      ]
+    },
+    {
+      "id": "A09",
+      "name": "ACCT-31\u2022\u2022\u2022\u2022",
+      "type": "ACCOUNT",
+      "risk": "Moderate",
+      "cases": [
+        "CASE-104",
+        "CASE-117"
+      ]
+    },
+    {
+      "id": "L07",
+      "name": "Vaishali Junction",
+      "type": "LOCATION",
+      "risk": "Low",
+      "cases": [
+        "CASE-104"
+      ]
+    },
+    {
+      "id": "O03",
+      "name": "BlueArc Logistics",
+      "type": "ORGANISATION",
+      "risk": "Moderate",
+      "cases": [
+        "CASE-117"
+      ]
+    },
+    {
+      "id": "P03",
+      "name": "Aarav Mehta",
+      "type": "PERSON",
+      "risk": "High",
+      "cases": [
+        "CASE-091"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r1",
+      "s": "p1",
+      "t": "p2",
+      "label": "CALLED",
+      "date": "2026-08-14",
+      "confidence": 0.91,
+      "evidence": [
+        "CDR-1042"
+      ],
+      "detail": "17 calls; 43 minutes total."
+    },
+    {
+      "id": "r2",
+      "s": "p1",
+      "t": "p3",
+      "label": "MET",
+      "date": "2026-08-14",
+      "confidence": 0.84,
+      "evidence": [
+        "FIR-023"
+      ],
+      "detail": "Narrative reference to a meeting near Sitapura Warehouse."
+    },
+    {
+      "id": "r3",
+      "s": "p1",
+      "t": "a1",
+      "label": "TRANSFERRED_TO",
+      "date": "2026-08-14",
+      "confidence": 0.97,
+      "evidence": [
+        "TXN-8821"
+      ],
+      "detail": "\u20b980,000 transfer; followed by two onward transfers."
+    },
+    {
+      "id": "r4",
+      "s": "p3",
+      "t": "l1",
+      "label": "LOCATED_AT",
+      "date": "2026-08-15",
+      "confidence": 0.88,
+      "evidence": [
+        "SURV-019"
+      ],
+      "detail": "Observed near the warehouse at 21:40."
+    },
+    {
+      "id": "r5",
+      "s": "p3",
+      "t": "p6",
+      "label": "CALLED",
+      "date": "2026-08-16",
+      "confidence": 0.93,
+      "evidence": [
+        "CDR-1110"
+      ],
+      "detail": "11 calls within 2 hours."
+    },
+    {
+      "id": "r6",
+      "s": "p2",
+      "t": "ph1",
+      "label": "USES",
+      "date": "2026-08-12",
+      "confidence": 0.95,
+      "evidence": [
+        "CDR-1007"
+      ],
+      "detail": "Phone associated with Rohan in source record."
+    },
+    {
+      "id": "r7",
+      "s": "p1",
+      "t": "v1",
+      "label": "USED",
+      "date": "2026-08-14",
+      "confidence": 0.79,
+      "evidence": [
+        "SURV-017"
+      ],
+      "detail": "Vehicle observed at the same location window."
+    },
+    {
+      "id": "r8",
+      "s": "p6",
+      "t": "o1",
+      "label": "ASSOCIATED_WITH",
+      "date": "2026-08-18",
+      "confidence": 0.82,
+      "evidence": [
+        "CASE-091"
+      ],
+      "detail": "Entity recurs in a separate case record."
+    },
+    {
+      "id": "R09",
+      "s": "P13",
+      "t": "P03",
+      "type": "CALLED",
+      "evidence": [
+        "CDR-2041"
+      ],
+      "confidence": 0.89,
+      "date": "2026-08-15T18:10:00",
+      "case": "CASE-091"
+    },
+    {
+      "id": "R10",
+      "s": "P13",
+      "t": "A09",
+      "type": "TRANSFERRED_TO",
+      "evidence": [
+        "TXN-9912"
+      ],
+      "confidence": 0.95,
+      "date": "2026-08-15T18:51:00",
+      "case": "CASE-104"
+    },
+    {
+      "id": "R11",
+      "s": "P13",
+      "t": "P15",
+      "type": "APPEARS_IN",
+      "evidence": [
+        "FIR-104"
+      ],
+      "confidence": 0.78,
+      "date": "2026-08-16T09:00:00",
+      "case": "CASE-104"
+    },
+    {
+      "id": "R12",
+      "s": "P15",
+      "t": "L07",
+      "type": "LOCATED_AT",
+      "evidence": [
+        "SURV-204"
+      ],
+      "confidence": 0.74,
+      "date": "2026-08-16T21:30:00",
+      "case": "CASE-104"
+    },
+    {
+      "id": "R13",
+      "s": "P15",
+      "t": "PH03",
+      "type": "USED",
+      "evidence": [
+        "CDR-2077"
+      ],
+      "confidence": 0.71,
+      "date": "2026-08-17T10:05:00",
+      "case": "CASE-117"
+    },
+    {
+      "id": "R14",
+      "s": "P15",
+      "t": "O03",
+      "type": "ASSOCIATED_WITH",
+      "evidence": [
+        "REG-301"
+      ],
+      "confidence": 0.76,
+      "date": "2026-08-17T11:20:00",
+      "case": "CASE-117"
+    },
+    {
+      "id": "R15",
+      "s": "P14",
+      "t": "PH03",
+      "type": "USED",
+      "evidence": [
+        "ID-552"
+      ],
+      "confidence": 0.42,
+      "date": "2026-08-17T12:00:00",
+      "case": "CASE-104"
+    },
+    {
+      "id": "R16",
+      "s": "P15",
+      "t": "PH03",
+      "type": "USED",
+      "evidence": [
+        "ID-553"
+      ],
+      "confidence": 0.71,
+      "date": "2026-08-17T12:15:00",
+      "case": "CASE-117"
+    },
+    {
+      "id": "R17",
+      "s": "P15",
+      "t": "P16",
+      "type": "MET",
+      "evidence": [
+        "SURV-204",
+        "CASE-117"
+      ],
+      "confidence": 0.8,
+      "date": "2026-08-18T08:00:00",
+      "case": "CASE-117"
+    }
+  ],
+  "evidence": {
+    "CDR-1042": {
+      "type": "CDR",
+      "date": "14 Aug 2026",
+      "title": "Communication record",
+      "content": "Aarav Mehta \u2194 Rohan Verma \u2014 17 calls, 43 minutes total between 18:02 and 21:18.",
+      "support": "Strong"
+    },
+    "FIR-023": {
+      "type": "FIR",
+      "date": "14 Aug 2026",
+      "title": "Incident narrative",
+      "content": "Narrative records a meeting involving Aarav Mehta and Kabir Singh near Sitapura Warehouse.",
+      "support": "Moderate"
+    },
+    "TXN-8821": {
+      "type": "FINANCIAL",
+      "date": "14 Aug 2026",
+      "title": "Transaction record",
+      "content": "\u20b980,000 transferred from a source account associated with Aarav to ACCT-07\u2022\u2022\u2022\u2022; two onward transfers followed.",
+      "support": "Strong"
+    },
+    "SURV-019": {
+      "type": "SURVEILLANCE",
+      "date": "15 Aug 2026",
+      "title": "Surveillance observation",
+      "content": "Kabir Singh observed near Sitapura Warehouse at 21:40.",
+      "support": "Moderate"
+    },
+    "CDR-1110": {
+      "type": "CDR",
+      "date": "16 Aug 2026",
+      "title": "Communication burst",
+      "content": "Kabir Singh \u2194 Nitin Rao \u2014 11 calls within a 2-hour window.",
+      "support": "Strong"
+    },
+    "CDR-1007": {
+      "type": "CDR",
+      "date": "12 Aug 2026",
+      "title": "Subscriber association",
+      "content": "Phone 98210XXXXX is associated with Rohan Verma in the source record.",
+      "support": "Strong"
+    },
+    "SURV-017": {
+      "type": "SURVEILLANCE",
+      "date": "14 Aug 2026",
+      "title": "Vehicle observation",
+      "content": "Vehicle RJ14AB1234 observed during the same location window as Aarav Mehta.",
+      "support": "Moderate"
+    },
+    "CASE-091": {
+      "type": "CASE HISTORY",
+      "date": "18 Aug 2026",
+      "title": "Cross-case recurrence",
+      "content": "Nitin Rao appears in a separate historical investigation record.",
+      "support": "Moderate"
+    },
+    "CDR-2041": {
+      "id": "CDR-2041",
+      "source_type": "CDR",
+      "source_record": "CDR-2041",
+      "content": "P13 contacted P03 repeatedly before a transfer event.",
+      "timestamp": "2026-08-15T18:10:00",
+      "support_strength": "strong",
+      "confidence": 0.89,
+      "status": "supported"
+    },
+    "TXN-9912": {
+      "id": "TXN-9912",
+      "source_type": "FINANCIAL",
+      "source_record": "TXN-9912",
+      "content": "ACCT-31\u2022\u2022\u2022\u2022 transferred funds to ACCT-07\u2022\u2022\u2022\u2022 within 41 minutes.",
+      "timestamp": "2026-08-15T18:51:00",
+      "support_strength": "strong",
+      "confidence": 0.95,
+      "status": "supported"
+    },
+    "FIR-104": {
+      "id": "FIR-104",
+      "source_type": "FIR",
+      "source_record": "FIR-104",
+      "content": "P13 is named in a separate case narrative with P15.",
+      "timestamp": "2026-08-16T09:00:00",
+      "support_strength": "moderate",
+      "confidence": 0.78,
+      "status": "supported"
+    },
+    "SURV-204": {
+      "id": "SURV-204",
+      "source_type": "SURVEILLANCE",
+      "source_record": "SURV-204",
+      "content": "P15 and P16 observed at Vaishali Junction.",
+      "timestamp": "2026-08-16T21:30:00",
+      "support_strength": "moderate",
+      "confidence": 0.74,
+      "status": "supported"
+    },
+    "CDR-2077": {
+      "id": "CDR-2077",
+      "source_type": "CDR",
+      "source_record": "CDR-2077",
+      "content": "Phone 99100XXXXX is associated with P15 in a CDR extract.",
+      "timestamp": "2026-08-17T10:05:00",
+      "support_strength": "moderate",
+      "confidence": 0.71,
+      "status": "supported"
+    },
+    "REG-301": {
+      "id": "REG-301",
+      "source_type": "REGISTRY",
+      "source_record": "REG-301",
+      "content": "A registry record associates P15 with BlueArc Logistics.",
+      "timestamp": "2026-08-17T11:20:00",
+      "support_strength": "moderate",
+      "confidence": 0.76,
+      "status": "supported"
+    },
+    "ID-552": {
+      "id": "ID-552",
+      "source_type": "IDENTITY",
+      "source_record": "ID-552",
+      "content": "Record claims phone 99100XXXXX belongs to P14.",
+      "timestamp": "2026-08-17T12:00:00",
+      "support_strength": "weak",
+      "confidence": 0.42,
+      "status": "conflict",
+      "conflict_group": "CG-01"
+    },
+    "ID-553": {
+      "id": "ID-553",
+      "source_type": "IDENTITY",
+      "source_record": "ID-553",
+      "content": "Another authorised record associates phone 99100XXXXX with P15.",
+      "timestamp": "2026-08-17T12:15:00",
+      "support_strength": "moderate",
+      "confidence": 0.71,
+      "status": "conflict",
+      "conflict_group": "CG-01"
+    },
+    "CASE-117": {
+      "id": "CASE-117",
+      "source_type": "CASE",
+      "source_record": "CASE-117",
+      "content": "P15 and P16 recur together in a separate investigation.",
+      "timestamp": "2026-08-18T08:00:00",
+      "support_strength": "moderate",
+      "confidence": 0.8,
+      "status": "supported"
+    }
+  },
+  "timeline": [
+    {
+      "date": "2026-08-12",
+      "time": "18:10",
+      "title": "Subscriber association detected",
+      "entity": "Rohan Verma",
+      "evidence": "CDR-1007"
+    },
+    {
+      "date": "2026-08-14",
+      "time": "18:02",
+      "title": "Communication burst begins",
+      "entity": "Aarav Mehta \u2194 Rohan Verma",
+      "evidence": "CDR-1042"
+    },
+    {
+      "date": "2026-08-14",
+      "time": "19:41",
+      "title": "Financial transfer detected",
+      "entity": "Aarav Mehta \u2192 ACCT-07\u2022\u2022\u2022\u2022",
+      "evidence": "TXN-8821"
+    },
+    {
+      "date": "2026-08-14",
+      "time": "21:10",
+      "title": "Vehicle observation",
+      "entity": "Aarav Mehta / RJ14AB1234",
+      "evidence": "SURV-017"
+    },
+    {
+      "date": "2026-08-15",
+      "time": "21:40",
+      "title": "Location observation",
+      "entity": "Kabir Singh / Sitapura Warehouse",
+      "evidence": "SURV-019"
+    },
+    {
+      "date": "2026-08-16",
+      "time": "17:20",
+      "title": "Communication burst",
+      "entity": "Kabir Singh \u2194 Nitin Rao",
+      "evidence": "CDR-1110"
+    },
+    {
+      "date": "2026-08-18",
+      "time": "10:30",
+      "title": "Cross-case recurrence",
+      "entity": "Nitin Rao",
+      "evidence": "CASE-091"
+    }
+  ],
+  "patterns": [
+    {
+      "name": "Communication Burst",
+      "severity": "High",
+      "text": "11 calls between Kabir Singh and Nitin Rao within 2 hours.",
+      "evidence": "CDR-1110"
+    },
+    {
+      "name": "Rapid Transfer Chain",
+      "severity": "High",
+      "text": "\u20b980,000 transfer followed by onward movement of funds.",
+      "evidence": "TXN-8821"
+    },
+    {
+      "name": "Cross-case Recurrence",
+      "severity": "Medium",
+      "text": "Nitin Rao appears in multiple investigation records.",
+      "evidence": "CASE-091"
+    },
+    {
+      "name": "Emerging Relationship",
+      "severity": "Medium",
+      "text": "Activity between Kabir Singh and Nitin Rao increases sharply in the investigation window.",
+      "evidence": "CDR-1110"
+    }
+  ],
+  "validation_lab": [
+    {
+      "id": "V1",
+      "name": "Evidence traceability",
+      "status": "PASS",
+      "detail": "Every surfaced relationship can open its supporting record(s)."
+    },
+    {
+      "id": "V2",
+      "name": "False-guilt guardrail",
+      "status": "PASS",
+      "detail": "Relevance is labelled as investigative relevance, never guilt."
+    },
+    {
+      "id": "V3",
+      "name": "Temporal ordering",
+      "status": "PASS",
+      "detail": "Events retain timestamps and can be reviewed chronologically."
+    },
+    {
+      "id": "V4",
+      "name": "Cross-case recurrence",
+      "status": "PASS",
+      "detail": "Entities recurring across cases are surfaced as a signal, not a verdict."
+    },
+    {
+      "id": "V5",
+      "name": "Identity conflict",
+      "status": "DEMO",
+      "detail": "Phone 99100XXXXX has contradictory ownership records; system flags it for review instead of silently merging."
+    },
+    {
+      "id": "V6",
+      "name": "Bridge vs degree",
+      "status": "DEMO",
+      "detail": "P13 is surfaced for linking separate case activity rather than merely having the highest degree."
+    },
+    {
+      "id": "V7",
+      "name": "Incomplete evidence",
+      "status": "DESIGNED",
+      "detail": "Missing evidence is represented as uncertainty and requires investigator review."
+    }
+  ]
+}

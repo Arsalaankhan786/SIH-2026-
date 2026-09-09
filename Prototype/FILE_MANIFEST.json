@@ -1,0 +1,18 @@
+[
+  {
+    "file": "INTEGRATION_NOTES.md",
+    "sha256": "b51549fd90b50d061c299679fad017d80c84478c10bd48597698fb3fbbe5c0c7"
+  },
+  {
+    "file": "README.md",
+    "sha256": "a4c62fb011a29f7fcb0a04755c4c733773f450a5eee13165ae4fe1527b60c389"
+  },
+  {
+    "file": "data.json",
+    "sha256": "efcaf4476c48155ce9932d862de5c0b6c50aeec6dd5611df3aa6c6cd184d0324"
+  },
+  {
+    "file": "index.html",
+    "sha256": "fc5d831cbf07fe5532160b3ea6d6c49a9f0ec8dc13a2747a648ddd507231bc13"
+  }
+]
